@@ -2,9 +2,9 @@
 Welcome to the Clip Hold wiki!
 
 Documentation is still in preparation.\
-Please see [README](/README.md) or [home page](https://clip-hold.taikun.design/) for basic usage.
+Please see [README](https://github.com/taikun114/Clip-Hold/README.md) or [home page](https://clip-hold.taikun.design/) for basic usage.
 
 ## 日本語
 Clip HoldのWikiへようこそ！
 ドキュメントはまだ準備中です。\
-基本的な使い方については[README](/docs/README-ja.md)または[ホームページ](https://clip-hold.taikun.design/jp)をご覧ください。
+基本的な使い方については[README](https://github.com/taikun114/Clip-Hold/docs/README-ja.md)または[ホームページ](https://clip-hold.taikun.design/jp)をご覧ください。
