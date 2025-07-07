@@ -26,6 +26,7 @@ If it says “Open Settings”, you do not have the permissions yet and will nee
 > 
 > This may happen if you update the app or move the app to a different folder.
 
+## 日本語
 ### 項目をコピーする
 ![定型文とコピー履歴](https://github.com/taikun114/Clip-Hold/blob/main/docs/images/Standard-Phrase-and-History-ja.png?raw=true)
 
