@@ -9,7 +9,7 @@ Standard phrases and copy history can also be copied by using shortcut keys.\
 For standard phrases, the default is **Control + Command + 1-0 numeric keys**, and for copy history, the default is **Option + Command + 1-0 numeric keys**.\
 Shortcut keys can be changed from the “Shortcuts” tab in Clip Hold settings.
 
-## Quick Paste
+### Quick Paste
 ![Quick Paste](https://github.com/taikun114/Clip-Hold/blob/main/docs/images/Quick-Paste.gif?raw=true)
 
 If the “Quick Paste” feature is enabled in the settings, the Command + V key action will be sent and **pasted into the foreground app** at the same time the selected content is copied.\
