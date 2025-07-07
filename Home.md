@@ -6,5 +6,6 @@ Please see [README](https://github.com/taikun114/Clip-Hold/blob/main/README.md) 
 
 ## 日本語
 Clip HoldのWikiへようこそ！
+
 ドキュメントはまだ準備中です。\
 基本的な使い方については[README](https://github.com/taikun114/Clip-Hold/blob/main/docs/README-ja.md)または[ホームページ](https://clip-hold.taikun.design/jp)をご覧ください。
