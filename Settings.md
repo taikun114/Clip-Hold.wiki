@@ -17,6 +17,9 @@
 - **Quick Paste**
   - Toggle the Quick Paste feature on or off. For more information about the Quick Paste feature, please see [this page](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#quick-paste).
   - Default: Off
+- **Temporarily Hide Menu Bar Icon**
+  - Toggle to hide the menu bar icon. The icon will reappear when you reopen the app.
+  - Default: Off
 
 #### Standard Phrases Window
 
@@ -196,6 +199,9 @@ You can open the repository page to give it a star, or open the [Buy Me a Coffee
   - デフォルト: 10
 - **クイックペースト**
   - クイックペースト機能を使用するかどうかを切り替えます。クイックペースト機能については[こちらのページ](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)をご覧ください。
+  - デフォルト: オフ
+- **メニューバーアイコンを一時的に非表示**
+  - メニューバーアイコンを非表示にするかどうかを切り替えます。アプリを開き直すと再びアイコンが表示されるようになります。
   - デフォルト: オフ
 
 #### 定型文ウィンドウ
