@@ -14,6 +14,8 @@ Of these notifications, only the notification that is sent “When an app is lau
 There is also a “Resume” button in this notification panel, where you can quickly resume clipboard monitoring by clicking on it.
 
 ## 日本語
+![通知](https://github.com/taikun114/Clip-Hold/blob/main/docs/images/Pause-Clipboard-Monitoring-ja.png?raw=true)
+
 Clip Holdには、**クリップボード監視の状態に応じて通知が送信される**機能が搭載されています。
 
 以下の時に通知が届きます。
