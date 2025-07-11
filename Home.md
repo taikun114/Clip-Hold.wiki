@@ -12,7 +12,7 @@ Documentation is still in preparation. There may be missing information.
   - Frequently asked questions and answers are listed here, so if you have any questions, please see here.
 - [**Standard Phrases and Copy History**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History)
   - For information on accessing Standard Phrases and Copy History and related features, please see here.
-- [**Standard Phrases Window and History Window**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-Window-and-History)
+- [**Standard Phrases Window and History Window**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-Window-and-History-Window)
   - For information on how to open and use the Standard Phrases Window and History Window, please see here.
 - [**Notifications**](https://github.com/taikun114/Clip-Hold/wiki/Notifications)
   - For information on notifications from Clip Hold, please see here.
@@ -31,7 +31,7 @@ Clip Holdの使い方から細かい設定まで、Clip Holdに関する情報�
   - Clip Holdに関する基本的な情報がまとめられています。まずはこちらをご覧ください。
 - [**FAQ**](https://github.com/taikun114/Clip-Hold/wiki/FAQ#%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - よくある質問と回答がまとめられていますので、気になることがあればこちらをご覧ください。
-- [**定型文とコピー履歴**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#%E6%97%A5%E6%9C%AC%E8%AA%9E)
+- [**定型文とコピー履歴**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History-Window#%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - 定型文とコピー履歴へのアクセス、およびその関連機能についてはこちらをご覧ください。
 - [**定型文ウィンドウと履歴ウィンドウ**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-Window-and-History#%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - 定型文ウィンドウと履歴ウィンドウの開き方と使い方についてはこちらをご覧ください。
