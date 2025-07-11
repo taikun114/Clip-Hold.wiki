@@ -8,15 +8,21 @@
 - **Maximum number of history items to save:**
   - Set the maximum number of history items to save. If you set a value less than the number of saved history items, the amount exceeding the set value will be deleted the next time the clipboard history is updated.
   - Default: Unlimited
+- **Quick Paste**
+  - Toggle the Quick Paste feature on or off. For more information about the Quick Paste feature, please see [**this page**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#quick-paste).
+  - Default: Off
+- **Scan QR Code Image**.
+  - Toggle to scan the QR Code when the image is copied.
+  - Default: Off
+
+#### Menu
+
 - **Maximum number of standard phrases to show in the menu:**
   - Set the maximum number of standard phrases to show in the menu.
   - Default: 5
 - **Maximum number of history items to show in the menu:**
   - Set the maximum number of history items to show in the menu.
   - Default: 10
-- **Quick Paste**
-  - Toggle the Quick Paste feature on or off. For more information about the Quick Paste feature, please see [this page](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#quick-paste).
-  - Default: Off
 - **Temporarily Hide Menu Bar Icon**
   - Toggle to hide the menu bar icon. The icon will reappear when you reopen the app.
   - Default: Off
@@ -43,6 +49,9 @@
   - Default: Off
 - **Always on Top**
   - Toggle to show the history window always on top.
+  - Default: Off
+- **Scroll to the Top When the List is Updated**
+  - Toggle to automatically scroll to the top when the history list is updated.
   - Default: Off
 
 ### Standard Phrases
@@ -107,6 +116,12 @@ You can add, delete, edit, and reorder standard phrases.
 - **Copy the 10th Standard Phrase**
   - Set the shortcut key to copy the 10th standard phrase.
   - Default: Control + Command + 0
+- **Add a New Standard Phrase**
+  - Set the shortcut key to add a new standard phrase.
+  - Default: Control + Command + A
+- **Add a Standard Phrase from Clipboard Contents**
+  - Set the shortcut key to add a new standard phrase using the current clipboard contents.
+  - Default: Control + Command + C
 
 #### Copy History
 
@@ -176,10 +191,10 @@ You can add, remove, or delete all apps to exclude from clipboard monitoring.
 Displays the app version, build number, and copyright information. You can check the app license information and contributors involved in the development.
 
 #### Support and Feedback
-You can report bugs, send feedback, and access the [community (discussion) page](https://github.com/taikun114/Clip-Hold/discussions).
+You can report bugs, send feedback, and access the [**community (discussion) page**](https://github.com/taikun114/Clip-Hold/discussions).
 
 #### Support Developer
-You can open the repository page to give it a star, or open the [Buy Me a Coffee](https://www.buymeacoffee.com/i_am_taikun) or [PayPal.Me](https://paypal.me/taikun114) pages.
+You can open the repository page to give it a star, or open the [**Buy Me a Coffee**](https://www.buymeacoffee.com/i_am_taikun) or [**PayPal.Me**](https://paypal.me/taikun114) pages.
 
 ## 日本語
 ### 一般
@@ -191,15 +206,21 @@ You can open the repository page to give it a star, or open the [Buy Me a Coffee
 - **履歴を保存する最大数:**
   - 履歴を保存する最大数を設定します。保存されている履歴の数より少ない値を設定すると、設定値を超えた分は、クリップボード履歴の次回更新時に削除されます。
   - デフォルト: 無制限
+- **クイックペースト**
+  - クイックペースト機能を使用するかどうかを切り替えます。クイックペースト機能については[**こちらのページ**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)をご覧ください。
+  - デフォルト: オフ
+- **QRコード画像をスキャンする**
+  - 画像をコピーしたときにQRコードのスキャンを行うかどうかを切り替えます。
+  - デフォルト: オフ
+
+#### メニュー
+
 - **メニューに表示する定型文の最大数:**
   - メニューに表示する定型文の最大数を設定します。
   - デフォルト: 5
 - **メニューに表示する履歴の最大数:**
   - メニューに表示する履歴の最大数を設定します。
   - デフォルト: 10
-- **クイックペースト**
-  - クイックペースト機能を使用するかどうかを切り替えます。クイックペースト機能については[こちらのページ](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)をご覧ください。
-  - デフォルト: オフ
 - **メニューバーアイコンを一時的に非表示**
   - メニューバーアイコンを非表示にするかどうかを切り替えます。アプリを開き直すと再びアイコンが表示されるようになります。
   - デフォルト: オフ
@@ -226,6 +247,9 @@ You can open the repository page to give it a star, or open the [Buy Me a Coffee
   - デフォルト: オフ
 - **常に最前面に表示**
   - 履歴ウィンドウを常に最前面に表示するかどうかを切り替えます。
+  - デフォルト: オフ
+- **リストが更新されたら最も上にスクロールする**
+  - 履歴リストが更新されたときに自動的に一番上にスクロールするかどうかを切り替えます。
   - デフォルト: オフ
 
 ### 定型文
@@ -290,6 +314,12 @@ You can open the repository page to give it a star, or open the [Buy Me a Coffee
 - **10番目の定型文をコピーする**
   - 10番目の定型文をコピーするためのショートカットキーを設定します。
   - デフォルト: Control + Command + 0
+- **新しい定型文を追加する**
+  - 新しい定型文を追加するためのショートカットキーを設定します。
+  - デフォルト: Control + Command + A
+- **クリップボードの内容から定型文を追加する**
+  - 現在のクリップボード内容を使って新しいスタンダードフレーズを追加するショートカットキーを設定します。
+  - デフォルト: Control + Command + C
 
 #### コピー履歴
 
@@ -359,7 +389,7 @@ You can open the repository page to give it a star, or open the [Buy Me a Coffee
 アプリのバージョン、ビルド番号、著作権情報が表示されます。アプリのライセンス情報、開発に携わった貢献者を確認することができます。
 
 #### サポートとフィードバック
-バグ報告、フィードバックの送信、[コミュニティ（ディスカッション）ページ](https://github.com/taikun114/Clip-Hold/discussions)へのアクセスを行うことができます。
+バグ報告、フィードバックの送信、[**コミュニティ（ディスカッション）ページ**](https://github.com/taikun114/Clip-Hold/discussions)へのアクセスを行うことができます。
 
 #### 開発者をサポート
-リポジトリにスターをつけるためにリポジトリへのページを開いたり、[Buy Me a Coffee](https://www.buymeacoffee.com/i_am_taikun)や[PayPal.Me](https://paypal.me/taikun114)のページを開いたりすることができます。
+リポジトリにスターをつけるためにリポジトリへのページを開いたり、[**Buy Me a Coffee**](https://www.buymeacoffee.com/i_am_taikun)や[**PayPal.Me**](https://paypal.me/taikun114)のページを開いたりすることができます。
