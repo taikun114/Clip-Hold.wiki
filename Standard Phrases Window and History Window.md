@@ -4,7 +4,7 @@
 
 All standard phrases and copy history can be accessed from the Standard Phrases Window and the History Window.\
 The Standard Phrases Window can be opened by clicking "Show All Standard Phrases..." in the Clip Hold menu bar icon, and the History Window by clicking "Show All Copy History...".\
-These windows can also be opened using shortcut keys. The Standard Phrases Window opens by default with Control + Command + V, and the History Window with Option + Command + V.
+These windows can also be opened using shortcut keys. The Standard Phrases Window opens by default with `^ (Control)` + `⌘ (Command)` + `V`, and the History Window with `⌥ (Option)` + `⌘ (Command)` + `V`.
 
 #### About Each Item
 You can copy items displayed in the window by double-clicking them.\
@@ -66,7 +66,7 @@ For settings related to the Standard Phrases Window, please refer to [**this pag
 
 すべての定型文やコピー履歴は、定型文ウィンドウと履歴ウィンドウからアクセスすることができます。\
 定型文ウィンドウは、Clip Holdのメニューバーアイコンの「すべての定型文を表示...」、履歴ウィンドウは「すべてのコピー履歴を表示...」をクリックすることで開くことができます。\
-これらのウィンドウはショートカットキーを使って開くこともできます。定型文ウィンドウはデフォルトでControl + Command + Vキー、履歴ウィンドウはデフォルトでOption + Command + Vキーで開くことができます。
+これらのウィンドウはショートカットキーを使って開くこともできます。`^ (Control)` + `⌘ (Command)` + `V`、履歴ウィンドウはデフォルトで`⌥ (Option)` + `⌘ (Command)` + `V`で開くことができます。
 
 #### 各項目について
 ウィンドウ内に表示される各項目をダブルクリックすることでコピーすることができます。\
