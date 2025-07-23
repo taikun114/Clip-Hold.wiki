@@ -5,15 +5,11 @@
 - **Launch at Login**
   - Toggles whether Clip Hold launches when your Mac logs in.
   - Default: Off
-- **Maximum number of history items to save:**
-  - Set the maximum number of history items to save. If you set a value less than the number of saved history items, the amount exceeding the set value will be deleted the next time the clipboard history is updated.
-  - Default: Unlimited
 - **Quick Paste**
   - Toggle the Quick Paste feature on or off. For more information about the Quick Paste feature, please see [**this page**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#quick-paste).
   - Default: Off
-- **Scan QR Code Image**.
-  - Toggle to scan the QR Code when the image is copied.
-  - Default: Off
+- **Only Text**
+  - Toggle to apply only text when performing Quick Paste.
 
 #### Menu
 
@@ -68,93 +64,127 @@
 #### Standard Phrases Settings
 You can add, delete, edit, and reorder standard phrases.
 
+### Copy History
+#### History Settings
+
+- **Maximum number of history items to save:**
+  - Set the maximum number of history items to save. If you set a value less than the number of saved history items, the amount exceeding the set value will be deleted the next time the clipboard history is updated.
+  - Default: Unlimited
+- **Maximum Size per File:**
+  - Only when a file smaller than the size set here is copied will it be saved in the history. Previous history items are not affected.
+  - Default: 1 GB
+- **Show alert when copying a file larger than:**
+  - When you copy a file that is larger than the size set here, you will get an alert asking if you want to save the copied file in the history or not.
+  - Default: 1 GB
+
+#### Manage History
+
+- **Clipboard History**
+  - **Import**
+    - Import a JSON file of the exported clipboard history.
+  - **Export**
+    - Export all clipboard history as a JSON file.
+- **Delete All History**
+  - Delete all saved copy history.
+
+#### Manage Saved Folder
+
+- **Number of Items in Saved Folder:**
+  - The number of items in the folder where copied files are saved is displayed.
+- **Total Size of the Saved Folder:**
+  - The total size of the folder where copied files are saved is displayed.
+- **Open Saved Folder**
+  - Open the folder where copied files are saved in Finder.
+- **Empty the Saved Folder**
+  - Delete all items in the folder where copied files are saved. Related history will also be deleted.
+
 ### Shortcuts
 #### Window Operations
 
 - **Open Standard Phrases Window**
   - Set the shortcut key to open the standard phrases window.
-  - Default: Control + Command + V
+  - Default: `^ (Control)` + `⌘ (Command)` + `V`
 - **Open History Window**
   - Set the shortcut key to open the history window.
-  - Default: Option + Command + V
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `V`
 
 #### Privacy
 
 - **Toggle Clipboard Monitoring**
   - Set the shortcut key to toggle clipboard monitoring.
-  - Default: Option + Command + M
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `M`
 
 #### Standard Phrases
 
 - **Copy the 1st Standard Phrase**
   - Set the shortcut key to copy the 1st standard phrase.
-  - Default: Control + Command + 1
+  - Default: `^ (Control)` + `⌘ (Command)` + `1`
 - **Copy the 2nd Standard Phrase**
   - Set the shortcut key to copy the 2nd standard phrase.
-  - Default: Control + Command + 2
+  - Default: `^ (Control)` + `⌘ (Command)` + `2`
 - **Copy the 3rd Standard Phrase**
   - Set the shortcut key to copy the 3rd standard phrase.
-  - Default: Control + Command + 3
+  - Default: `^ (Control)` + `⌘ (Command)` + `3`
 - **Copy the 4th Standard Phrase**
   - Set the shortcut key to copy the 4th standard phrase.
-  - Default: Control + Command + 4
+  - Default: `^ (Control)` + `⌘ (Command)` + `4`
 - **Copy the 5th Standard Phrase**
   - Set the shortcut key to copy the 5th standard phrase.
-  - Default: Control + Command + 5
+  - Default: `^ (Control)` + `⌘ (Command)` + `5`
 - **Copy the 6th Standard Phrase**
   - Set the shortcut key to copy the 6th standard phrase.
-  - Default: Control + Command + 6
+  - Default: `^ (Control)` + `⌘ (Command)` + `6`
 - **Copy the 7th Standard Phrase**
   - Set the shortcut key to copy the 7th standard phrase.
-  - Default: Control + Command + 7
+  - Default: `^ (Control)` + `⌘ (Command)` + `7`
 - **Copy the 8th Standard Phrase**
   - Set the shortcut key to copy the 8th standard phrase.
-  - Default: Control + Command + 8
+  - Default: `^ (Control)` + `⌘ (Command)` + `8`
 - **Copy the 9th Standard Phrase**
   - Set the shortcut key to copy the 9th standard phrase.
-  - Default: Control + Command + 9
+  - Default: `^ (Control)` + `⌘ (Command)` + `9`
 - **Copy the 10th Standard Phrase**
   - Set the shortcut key to copy the 10th standard phrase.
-  - Default: Control + Command + 0
+  - Default: `^ (Control)` + `⌘ (Command)` + `0`
 - **Add a New Standard Phrase**
   - Set the shortcut key to add a new standard phrase.
-  - Default: Control + Command + A
+  - Default: `^ (Control)` + `⌘ (Command)` + `A`
 - **Add a Standard Phrase from Clipboard Contents**
   - Set the shortcut key to add a new standard phrase using the current clipboard contents.
-  - Default: Control + Command + C
+  - Default: `^ (Control)` + `⌘ (Command)` + `C`
 
 #### Copy History
 
 - **Copy the 1st History Item**
   - Set the shortcut key to copy the 1st history item.
-  - Default: Option + Command + 1
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `1`
 - **Copy the 2nd History Item**
   - Set the shortcut key to copy the 2nd history item.
-  - Default: Option + Command + 2
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `2`
 - **Copy the 3rd History Item**
   - Set the shortcut key to copy the 3rd history item.
-  - Default: Option + Command + 3
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `3`
 - **Copy the 4th History Item**
   - Set the shortcut key to copy the 4th history item.
-  - Default: Option + Command + 4
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `4`
 - **Copy the 5th History Item**
   - Set the shortcut key to copy the 5th history item.
-  - Default: Option + Command + 5
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `5`
 - **Copy the 6th History Item**
   - Set the shortcut key to copy the 6th history item.
-  - Default: Option + Command + 6
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `6`
 - **Copy the 7th History Item**
   - Set the shortcut key to copy the 7th history item.
-  - Default: Option + Command + 7
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `7`
 - **Copy the 8th History Item**
   - Set the shortcut key to copy the 8th history item.
-  - Default: Option + Command + 8
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `8`
 - **Copy the 9th History Item**
   - Set the shortcut key to copy the 9th history item.
-  - Default: Option + Command + 9
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `9`
 - **Copy the 10th History Item**
   - Set the shortcut key to copy the 10th history item.
-  - Default: Option + Command + 0
+  - Default: `⌥ (Option)` + `⌘ (Command)` + `0`
 
 ### Privacy
 #### Clipboard
@@ -164,13 +194,6 @@ You can add, delete, edit, and reorder standard phrases.
     - Pause Clipboard Monitoring.
   - **Resume**
     - Resume Clipboard Monitoring.
-- **Clipboard History**
-  - **Import**
-    - Import a JSON file of the exported clipboard history.
-  - **Export**
-    - Export all clipboard history as a JSON file.
-- **Delete All History**
-  - Delete all saved copy history.
 
 #### Permission
 
@@ -203,15 +226,11 @@ You can open the repository page to give it a star, or open the [**Buy Me a Coff
 - **ログイン時に開く**
   - Macのログイン時にClip Holdを起動するかどうかを切り替えます。
   - デフォルト: オフ
-- **履歴を保存する最大数:**
-  - 履歴を保存する最大数を設定します。保存されている履歴の数より少ない値を設定すると、設定値を超えた分は、クリップボード履歴の次回更新時に削除されます。
-  - デフォルト: 無制限
 - **クイックペースト**
   - クイックペースト機能を使用するかどうかを切り替えます。クイックペースト機能については[**こちらのページ**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)をご覧ください。
   - デフォルト: オフ
-- **QRコード画像をスキャンする**
-  - 画像をコピーしたときにQRコードのスキャンを行うかどうかを切り替えます。
-  - デフォルト: オフ
+- **テキストのみ**
+  - クイックペーストを行う際、テキストのみを対象とするかどうかを切り替えます。
 
 #### メニュー
 
@@ -266,93 +285,127 @@ You can open the repository page to give it a star, or open the [**Buy Me a Coff
 #### 定型文の設定
 定型文の追加、削除、編集、並び替えを行うことができます。
 
+### コピー履歴
+#### 履歴の設定
+
+- **履歴を保存する最大数:**
+  - 履歴を保存する最大数を設定します。保存されている履歴の数より少ない値を設定すると、設定値を超えた分は、クリップボード履歴の次回更新時に削除されます。
+  - デフォルト: 無制限
+- **ファイル1つあたりの最大容量:**
+  - ここで設定した容量よりも小さいファイルがコピーされた時だけ、履歴に保存されます。過去の履歴は影響を受けません。
+  - デフォルト: 1 GB
+- **次の容量より大きいファイルコピー時にアラートを表示:**
+  - ここで設定した容量よりも大きいファイルをコピーしようとした際に、コピーしたファイルを履歴に保存するかどうかを求めるアラートが表示されます。
+  - デフォルト: 1 GB
+
+#### 履歴の管理
+
+- **クリップボード履歴**
+  - **インポート**
+    - 書き出したクリップボード履歴のJSONファイルを読み込みます。
+  - **エクスポート**
+    - すべてのクリップボード履歴をJSONファイルとして書き出します。
+- **すべての履歴を削除**
+  - 保存されたすべてのコピー履歴を削除します。
+
+#### 保存フォルダの管理
+
+- **保存フォルダの項目数:**
+  - コピーしたファイルが保存されているフォルダ内の項目数が表示されます。
+- **保存フォルダの総容量:**
+  - コピーしたファイルが保存されているフォルダ内の総容量が表示されます。
+- **保存フォルダを開く**
+  - コピーしたファイルが保存されているフォルダをFinderで開きます。
+- **保存フォルダを空にする**
+  - コピーしたファイルが保存されているフォルダ内の項目をすべて削除します。関連する履歴も削除されます。
+
 ### ショートカット
 #### ウィンドウ操作
 
 - **定型文ウィンドウを開く**
   - 定型文ウィンドウを開くためのショートカットキーを設定します。
-  - デフォルト: Control + Command + V
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `V`
 - **履歴ウィンドウを開く**
   - 履歴ウィンドウを開くためのショートカットキーを設定します。
-  - デフォルト: Option + Command + V
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `V`
 
 #### プライバシー
 
 - **クリップボード監視を切り替える**
   - クリップボード監視を切り替えるためのショートカットキーを設定します。
-  - デフォルト: Option + Command + M
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `M`
 
 #### 定型文
 
 - **1番目の定型文をコピーする**
   - 1番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 1
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `1`
 - **2番目の定型文をコピーする**
   - 2番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 2
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `2`
 - **3番目の定型文をコピーする**
   - 3番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 3
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `3`
 - **4番目の定型文をコピーする**
   - 4番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 4
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `4`
 - **5番目の定型文をコピーする**
   - 5番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 5
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `5`
 - **6番目の定型文をコピーする**
   - 6番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 6
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `6`
 - **7番目の定型文をコピーする**
   - 7番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 7
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `7`
 - **8番目の定型文をコピーする**
   - 8番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 8
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `8`
 - **9番目の定型文をコピーする**
   - 9番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 9
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `9`
 - **10番目の定型文をコピーする**
   - 10番目の定型文をコピーするためのショートカットキーを設定します。
-  - デフォルト: Control + Command + 0
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `0`
 - **新しい定型文を追加する**
   - 新しい定型文を追加するためのショートカットキーを設定します。
-  - デフォルト: Control + Command + A
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `A`
 - **クリップボードの内容から定型文を追加する**
   - 現在のクリップボード内容を使って新しいスタンダードフレーズを追加するショートカットキーを設定します。
-  - デフォルト: Control + Command + C
+  - デフォルト: `^ (Control)` + `⌘ (Command)` + `C`
 
 #### コピー履歴
 
 - **1番目の履歴をコピーする**
   - 1番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 1
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `1`
 - **2番目の履歴をコピーする**
   - 2番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 2
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `2`
 - **3番目の履歴をコピーする**
   - 3番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 3
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `3`
 - **4番目の履歴をコピーする**
   - 4番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 4
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `4`
 - **5番目の履歴をコピーする**
   - 5番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 5
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `5`
 - **6番目の履歴をコピーする**
   - 6番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 6
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `6`
 - **7番目の履歴をコピーする**
   - 7番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 7
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `7`
 - **8番目の履歴をコピーする**
   - 8番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 8
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `8`
 - **9番目の履歴をコピーする**
   - 9番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 9
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `9`
 - **10番目の履歴をコピーする**
   - 10番目の履歴をコピーするためのショートカットキーを設定します。
-  - デフォルト: Option + Command + 0
+  - デフォルト: `⌥ (Option)` + `⌘ (Command)` + `0`
 
 ### プライバシー
 #### クリップボード
@@ -362,13 +415,6 @@ You can open the repository page to give it a star, or open the [**Buy Me a Coff
     - クリップボード監視を一時停止します。
   - **再開**
     - クリップボード監視を再開します。
-- **クリップボード履歴**
-  - **インポート**
-    - 書き出したクリップボード履歴のJSONファイルを読み込みます。
-  - **エクスポート**
-    - すべてのクリップボード履歴をJSONファイルとして書き出します。
-- **すべての履歴を削除**
-  - 保存されたすべてのコピー履歴を削除します。
 
 #### 権限
 
