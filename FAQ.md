@@ -24,9 +24,10 @@ For information about the data the app acquires and how it is handled, please re
 The app size is less than 10 MB and is designed to run comfortably even on older systems.
 
 ### Does Clip Hold support images or files?
-**No, it only supports text.**
-
-While there are plans to support more than just text in the future, it currently only supports text format.
+**Yes, the latest version supports the following file types.**
+- Text
+- File
+- Image
 
 ### What should I do if I find a bug?
 Please report bugs according to the instructions on the [**Support and Feedback**](https://clip-hold.taikun.design/support) page.
@@ -94,9 +95,10 @@ Clip Holdは、**macOS Sonoma（14.0）またはそれ以降**がインストー
 アプリの大きさは10 MBを切っており、古いシステムでも快適に動作するように設計されています。
 
 ### Clip Holdは画像やファイルなどに対応していますか？
-**いいえ、テキストにのみ対応しています。**
-
-将来的にはテキスト以外にも対応させたいとは思っていますが、少なくとも現時点ではテキスト形式にしか対応していません。
+**はい、最新バージョンでは次のファイル種類に対応しています。**
+- テキスト
+- ファイル
+- 画像
 
 ### バグを見つけた場合はどうしたらいいですか？
 [**サポートとフィードバック**](https://clip-hold.taikun.design/jp/support)ページの内容に従ってバグを報告してください。
