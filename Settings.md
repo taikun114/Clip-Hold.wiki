@@ -4,51 +4,52 @@
 
 - **Launch at Login**
   - Toggles whether Clip Hold launches when your Mac logs in.
-  - Default: Off
+  - Default: `Off`
 - **Quick Paste**
   - Toggle the Quick Paste feature on or off. For more information about the Quick Paste feature, please see [**this page**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#quick-paste).
-  - Default: Off
+  - Default: `Off`
 - **Only Text**
   - Toggle to apply only text when performing Quick Paste.
+  - Default: `Off`
 
 #### Menu
 
 - **Maximum number of standard phrases to show in the menu:**
   - Set the maximum number of standard phrases to show in the menu.
-  - Default: 5
+  - Default: `5`
 - **Maximum number of history items to show in the menu:**
   - Set the maximum number of history items to show in the menu.
-  - Default: 10
+  - Default: `10`
 - **Temporarily Hide Menu Bar Icon**
   - Toggle to hide the menu bar icon. The icon will reappear when you reopen the app.
-  - Default: Off
+  - Default: `Off`
 
 #### Standard Phrases Window
 
 - **Show Numbers**
   - Toggle to show or not show numbers for each item in the standard phrases window.
-  - Default: Off
+  - Default: `Off`
 - **Do not close window on double click**
   - Toggle to keep the window from closing when copying by double-clicking each item shown in the standard phrases window.
-  - Default: Off
+  - Default: `Off`
 - **Always on Top**
   - Toggle to show the standard phrases window always on top.
-  - Default: Off
+  - Default: `Off`
 
 #### History Window
 
 - **Show Numbers**
   - Toggle to show or not show numbers for each item in the history window.
-  - Default: Off
+  - Default: `Off`
 - **Do not close window on double click**
   - Toggle to keep the window from closing when copying by double-clicking each item shown in the history window.
-  - Default: Off
+  - Default: `Off`
 - **Always on Top**
   - Toggle to show the history window always on top.
-  - Default: Off
+  - Default: `Off`
 - **Scroll to the Top When the List is Updated**
   - Toggle to automatically scroll to the top when the history list is updated.
-  - Default: Off
+  - Default: `Off`
 
 ### Standard Phrases
 #### Manage Standard Phrases
@@ -69,13 +70,13 @@ You can add, delete, edit, and reorder standard phrases.
 
 - **Maximum number of history items to save:**
   - Set the maximum number of history items to save. If you set a value less than the number of saved history items, the amount exceeding the set value will be deleted the next time the clipboard history is updated.
-  - Default: Unlimited
+  - Default: `Unlimited`
 - **Maximum Size per File:**
   - Only when a file smaller than the size set here is copied will it be saved in the history. Previous history items are not affected.
-  - Default: 1 GB
+  - Default: `1 GB`
 - **Show alert when copying a file larger than:**
   - When you copy a file that is larger than the size set here, you will get an alert asking if you want to save the copied file in the history or not.
-  - Default: 1 GB
+  - Default: `1 GB`
 
 #### Manage History
 
@@ -225,51 +226,52 @@ You can open the repository page to give it a star, or open the [**Buy Me a Coff
 
 - **ログイン時に開く**
   - Macのログイン時にClip Holdを起動するかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **クイックペースト**
   - クイックペースト機能を使用するかどうかを切り替えます。クイックペースト機能については[**こちらのページ**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#%E3%82%AF%E3%82%A4%E3%83%83%E3%82%AF%E3%83%9A%E3%83%BC%E3%82%B9%E3%83%88)をご覧ください。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **テキストのみ**
   - クイックペーストを行う際、テキストのみを対象とするかどうかを切り替えます。
+  - デフォルト: `オフ`
 
 #### メニュー
 
 - **メニューに表示する定型文の最大数:**
   - メニューに表示する定型文の最大数を設定します。
-  - デフォルト: 5
+  - デフォルト: `5`
 - **メニューに表示する履歴の最大数:**
   - メニューに表示する履歴の最大数を設定します。
-  - デフォルト: 10
+  - デフォルト: `10`
 - **メニューバーアイコンを一時的に非表示**
   - メニューバーアイコンを非表示にするかどうかを切り替えます。アプリを開き直すと再びアイコンが表示されるようになります。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 
 #### 定型文ウィンドウ
 
 - **番号を表示する**
   - 定型文ウィンドウに表示される各項目に番号を表示するかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **ダブルクリック時にウィンドウを閉じない**
   - 定型文ウィンドウに表示される各項目をダブルクリックしてコピーしたときにウィンドウを閉じないようにするかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **常に最前面に表示**
   - 定型文ウィンドウを常に最前面に表示するかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 
 #### 履歴ウィンドウ
 
 - **番号を表示する**
   - 履歴ウィンドウに表示される各項目に番号を表示するかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **ダブルクリック時にウィンドウを閉じない**
   - 履歴ウィンドウに表示される各項目をダブルクリックしてコピーしたときにウィンドウを閉じないようにするかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **常に最前面に表示**
   - 履歴ウィンドウを常に最前面に表示するかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 - **リストが更新されたら最も上にスクロールする**
   - 履歴リストが更新されたときに自動的に一番上にスクロールするかどうかを切り替えます。
-  - デフォルト: オフ
+  - デフォルト: `オフ`
 
 ### 定型文
 #### 定型文の管理
@@ -290,13 +292,13 @@ You can open the repository page to give it a star, or open the [**Buy Me a Coff
 
 - **履歴を保存する最大数:**
   - 履歴を保存する最大数を設定します。保存されている履歴の数より少ない値を設定すると、設定値を超えた分は、クリップボード履歴の次回更新時に削除されます。
-  - デフォルト: 無制限
+  - デフォルト: `無制限`
 - **ファイル1つあたりの最大容量:**
   - ここで設定した容量よりも小さいファイルがコピーされた時だけ、履歴に保存されます。過去の履歴は影響を受けません。
-  - デフォルト: 1 GB
+  - デフォルト: `1 GB`
 - **次の容量より大きいファイルコピー時にアラートを表示:**
   - ここで設定した容量よりも大きいファイルをコピーしようとした際に、コピーしたファイルを履歴に保存するかどうかを求めるアラートが表示されます。
-  - デフォルト: 1 GB
+  - デフォルト: `1 GB`
 
 #### 履歴の管理
 
