@@ -29,7 +29,7 @@ Clip Holdの使い方から細かい設定まで、Clip Holdに関する情報�
 
 - [**ホームページ**](https://clip-hold.taikun.design/jp)
   - Clip Holdに関する基本的な情報がまとめられています。まずはこちらをご覧ください。
-- [**FAQ**](https://github.com/taikun114/Clip-Hold/wiki/FAQ#%E6%97%A5%E6%9C%AC%E8%AA%9E)
+- [**よくある質問と回答**](https://github.com/taikun114/Clip-Hold/wiki/FAQ#%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - よくある質問と回答がまとめられていますので、気になることがあればこちらをご覧ください。
 - [**定型文とコピー履歴**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History-Window#%E6%97%A5%E6%9C%AC%E8%AA%9E)
   - 定型文とコピー履歴へのアクセス、およびその関連機能についてはこちらをご覧ください。
