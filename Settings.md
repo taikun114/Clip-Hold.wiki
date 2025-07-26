@@ -8,7 +8,7 @@
 - **Quick Paste**
   - Toggle the Quick Paste feature on or off. For more information about the Quick Paste feature, please see [**this page**](https://github.com/taikun114/Clip-Hold/wiki/Standard-Phrases-and-Copy-History#quick-paste).
   - Default: `Off`
-- **Only Text**
+- **Text Only**
   - Toggle to apply only text when performing Quick Paste.
   - Default: `Off`
 
