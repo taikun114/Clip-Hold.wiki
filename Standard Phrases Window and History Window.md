@@ -34,10 +34,10 @@ You can filter and sort individually from the two buttons to the right of the se
 
 Filtering options are as follows.
 - All Items
-- Only Text
-- Only Files
+- Text Only
+- Files Only
   - Includes images.
-- Only Images
+- Images Only
 
 Sorting options are as follows.
 - Newest to Oldest
