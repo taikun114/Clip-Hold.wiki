@@ -35,6 +35,7 @@ You can filter and sort individually from the two buttons to the right of the se
 Filtering options are as follows.
 - All Items
 - Text Only
+- Links Only
 - Files Only
   - Includes images.
 - Images Only
@@ -97,6 +98,7 @@ For settings related to the Standard Phrases Window, please refer to [**this pag
 フィルタリングオプションは以下の通りです。
 - すべての項目
 - テキストのみ
+- リンクのみ
 - ファイルのみ
   - 画像を含みます。
 - 画像のみ
